@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">얼굴 가림</string>
+    <string name="title_activity_main">얼굴 가림</string>
+    <string name="package_name">com.example.faceblur</string>
+    <string name="custom_url_scheme">com.example.faceblur</string>
+</resources>
