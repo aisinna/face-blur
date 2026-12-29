@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.faceblur",
+  "appName": "얼굴 가림",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}
